@@ -1,0 +1,5 @@
+{
+  "name": "goal-meter",
+  "owner": { "name": "hoangduc01" },
+  "plugins": [{ "name": "goal-meter", "source": "./" }]
+}

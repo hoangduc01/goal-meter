@@ -1,0 +1,1 @@
+{ "name": "goal-meter", "version": "0.1.0", "description": "Đo khối lượng việc Claude làm trong phiên: số việc, thao tác, thời gian", "types": "./types/index.d.ts" }
